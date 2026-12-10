@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bnprt-lab.github.io/stock-contributor-tools-benchmark-2027/sitemap.xml
